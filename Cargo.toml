@@ -1,0 +1,17 @@
+[package]
+name = "field-splitter"
+version = "0.1.0"
+edition = "2021"
+authors = ["Theo G."]
+license = "MIT"
+description = "Split delimited records with quoted fields and escapes"
+
+[lib]
+name = "fsplit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fsplit"
+path = "src/main.rs"
+
+[dependencies]
